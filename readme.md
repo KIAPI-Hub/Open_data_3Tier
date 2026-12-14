@@ -11,4 +11,4 @@
 본 연구를 통해 수집된 데이터는 3Tier 연계형 자율주행 서비스의 검증을 위해 가공된 실도로 주행 데이터를 제공하며, 이를 기반으로 데이터의 무결성·정합성 및 안전성·신뢰성을 검증할 수 있는 소프트웨어를 함께 제공함
 
 **데이터 포맷**
-ROS기반 C/C++/Pythoin, (DATA) ROS bag, (Text) CSV, TXT 등..
+ROS기반 C/C++/Pythoin, (DATA) ROS bag, (Text) CSV, TXT 등
